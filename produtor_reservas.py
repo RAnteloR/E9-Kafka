@@ -19,7 +19,7 @@ producer = Producer({"bootstrap.servers": os.environ.get("KAFKA", "kafka:9092")}
 
 
 def informe(err, msg):
-    # Execútase cando Kafka confirma a mensaxe
+    # Se ejecuta cuando kafka confirma que el mensaje se ha enviado correctamente o si ha habido un error
     if err:
         print("Erro:", err)
     else:
